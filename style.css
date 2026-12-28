@@ -315,3 +315,12 @@ figcaption{margin-top:10px;color:#59657a;font-size:15px;line-height:1.45}
 .signal .lede h3{font-size:clamp(32px,3.3vw,48px);line-height:1.08}
 @media(max-width:760px){.dawn .set{left:0;width:100%;margin-top:-14px;translate:none}.dawn .set img{-webkit-mask-image:linear-gradient(#0000,#000 8%,#000 90%,#0000);mask-image:linear-gradient(#0000,#000 8%,#000 90%,#0000)}.dawn .btns .btn{flex:1 1 100%}.dawn .line{font-size:clamp(31px,9.2vw,54px)}}
 .signal .brief{margin-top:26px;padding-top:22px;border-top:3px solid var(--gold)}.signal .brief h4{margin:0;color:var(--ink);font:600 20px/1.3 var(--ui)}.signal .brief .tidy{margin:10px 0 0}.signal .brief .tidy li{color:var(--ink)}.signal .brief p{margin:14px 0 0;font-size:16.5px;line-height:1.5}
+
+/* The GrahamFetch logo, Dec. 28, 2026 */
+.lockup.gf{width:min(100%,420px);height:auto}.page-open .lockup.gf{width:min(100%,540px)}
+.control .lockup.gf{width:min(74%,360px);margin:0 auto clamp(26px,2.6vw,40px)}
+/* Choose your view */
+.views{margin-top:clamp(30px,3vw,44px)}.views .shot img{border:0}
+.legal a{white-space:nowrap}
+.go{margin:clamp(24px,2.6vw,38px) 0 0;color:var(--white);font:400 clamp(40px,5vw,74px)/1.04 var(--display);text-wrap:balance}.go span{display:inline-block}.go+.lead{margin-top:20px}
+.control .status{margin:12px auto 0;color:#aeb9c9;font-size:16px}
