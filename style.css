@@ -324,3 +324,11 @@ figcaption{margin-top:10px;color:#59657a;font-size:15px;line-height:1.45}
 .legal a{white-space:nowrap}
 .go{margin:clamp(24px,2.6vw,38px) 0 0;color:var(--white);font:400 clamp(40px,5vw,74px)/1.04 var(--display);text-wrap:balance}.go span{display:inline-block}.go+.lead{margin-top:20px}
 .control .status{margin:12px auto 0;color:#aeb9c9;font-size:16px}
+
+/* The G2 wordmarks have built-in side margins. Align their visible edges. */
+.page-open .lockup.gf,.fetch .lockup.gf{transform:translateX(-4.75%)}
+.slate .ident .gf-icon{border-radius:22%;box-shadow:0 0 0 1px #ffffff24}
+@media print{
+  .page-open.navy,.fetch.navy,.control.dark{background:white;color:var(--ink)}
+  :is(.page-open.navy,.fetch.navy,.control.dark) :is(h1,h2,h3,p,li,span){color:var(--ink)}
+}
